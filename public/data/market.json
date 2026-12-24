@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:16:30.041780+00:00",
+  "updatedAt": "2026-12-24T22:16:24.187023+00:00",
   "source": "tcgplayer",
   "fetched": 24,
   "kept": 0,
@@ -20,7 +20,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:01.670420+00:00"
+      "lastUpdated": "2026-12-24T22:15:56.127784+00:00"
     },
     "OP-01-W2": {
       "price": 1311.42,
@@ -38,7 +38,7 @@
       "momentum": "neutral",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:03.074490+00:00"
+      "lastUpdated": "2026-12-24T22:15:57.393122+00:00"
     },
     "OP-02": {
       "price": 485.54,
@@ -56,7 +56,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:04.424315+00:00"
+      "lastUpdated": "2026-12-24T22:15:58.688388+00:00"
     },
     "OP-03": {
       "price": 466.65,
@@ -74,7 +74,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:05.730296+00:00"
+      "lastUpdated": "2026-12-24T22:16:00.008740+00:00"
     },
     "OP-04": {
       "price": 476.49,
@@ -92,7 +92,7 @@
       "momentum": "neutral",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:07.051828+00:00"
+      "lastUpdated": "2026-12-24T22:16:01.226371+00:00"
     },
     "OP-05": {
       "price": 992.64,
@@ -110,7 +110,7 @@
       "momentum": "bullish",
       "signal": "BUY",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:08.138066+00:00"
+      "lastUpdated": "2026-12-24T22:16:02.356643+00:00"
     },
     "OP-06": {
       "price": 368.82,
@@ -128,7 +128,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:09.234247+00:00"
+      "lastUpdated": "2026-12-24T22:16:03.541080+00:00"
     },
     "OP-07": {
       "price": 269.2,
@@ -146,7 +146,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:10.427009+00:00"
+      "lastUpdated": "2026-12-24T22:16:04.851507+00:00"
     },
     "OP-08": {
       "price": 227.5,
@@ -164,7 +164,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:11.731069+00:00"
+      "lastUpdated": "2026-12-24T22:16:06.000766+00:00"
     },
     "OP-09": {
       "price": 574.61,
@@ -174,7 +174,7 @@
       "low52w": 557.99,
       "volume30d": 25,
       "soldLast7d": 9,
-      "listings": 44,
+      "listings": 45,
       "bid": 529.14,
       "ask": 556.99,
       "spread": 5.1,
@@ -182,7 +182,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:13.058856+00:00"
+      "lastUpdated": "2026-12-24T22:16:07.322951+00:00"
     },
     "OP-10": {
       "price": 240.34,
@@ -200,7 +200,7 @@
       "momentum": "neutral",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:14.278856+00:00"
+      "lastUpdated": "2026-12-24T22:16:08.577916+00:00"
     },
     "OP-11": {
       "price": 498.05,
@@ -218,7 +218,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:15.506246+00:00"
+      "lastUpdated": "2026-12-24T22:16:09.698650+00:00"
     },
     "OP-12": {
       "price": 258.85,
@@ -227,7 +227,7 @@
       "high52w": 382.98,
       "low52w": 234.99,
       "volume30d": 41,
-      "soldLast7d": 8,
+      "soldLast7d": 6,
       "listings": 32,
       "bid": 237.46,
       "ask": 249.96,
@@ -236,29 +236,29 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:16.781631+00:00"
+      "lastUpdated": "2026-12-24T22:16:10.926045+00:00"
     },
     "OP-13": {
       "price": 404.1,
       "prev": 404.1,
-      "change30d": 4.7,
+      "change30d": 1.3,
       "high52w": 750.0,
       "low52w": 56.99,
-      "volume30d": 193,
-      "soldLast7d": 50,
+      "volume30d": 192,
+      "soldLast7d": 46,
       "listings": 65,
       "bid": 370.48,
       "ask": 389.98,
       "spread": 5.1,
       "rsi": 56,
-      "momentum": "bullish",
-      "signal": "BUY",
+      "momentum": "neutral",
+      "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:17.910331+00:00"
+      "lastUpdated": "2026-12-24T22:16:12.182837+00:00"
     },
     "OP-14": {
       "price": 229.21,
-      "prev": 229.37,
+      "prev": 229.21,
       "change30d": -3.6,
       "high52w": 367.24,
       "low52w": 216.0,
@@ -272,7 +272,7 @@
       "momentum": "bearish",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:19.122663+00:00"
+      "lastUpdated": "2026-12-24T22:16:13.317592+00:00"
     },
     "OP-15": {
       "price": 253.64,
@@ -290,53 +290,53 @@
       "momentum": "bullish",
       "signal": "BUY",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:20.323894+00:00"
+      "lastUpdated": "2026-12-24T22:16:14.540282+00:00"
     },
     "OP-16": {
-      "price": 186.71,
+      "price": 186.5,
       "prev": 186.71,
-      "change30d": -9.7,
+      "change30d": -9.5,
       "high52w": 342.48,
       "low52w": 134.95,
       "volume30d": 181,
-      "soldLast7d": 61,
-      "listings": 49,
+      "soldLast7d": 62,
+      "listings": 50,
       "bid": 170.0,
       "ask": 178.95,
       "spread": 5.1,
-      "rsi": 39,
+      "rsi": 38,
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:21.520601+00:00"
+      "lastUpdated": "2026-12-24T22:16:15.824871+00:00"
     },
     "OP-17": {
-      "price": 216.28,
-      "prev": 214.58,
+      "price": 216.22,
+      "prev": 216.28,
       "change30d": -17.0,
       "high52w": 532.99,
       "low52w": 196.0,
       "volume30d": 543,
-      "soldLast7d": 275,
+      "soldLast7d": 272,
       "listings": 61,
-      "bid": 204.23,
-      "ask": 214.98,
+      "bid": 204.2,
+      "ask": 214.95,
       "spread": 5.1,
       "rsi": 28,
       "momentum": "bearish",
       "signal": "PREORDER",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:22.826874+00:00"
+      "lastUpdated": "2026-12-24T22:16:17.031746+00:00"
     },
     "OP-18": {
-      "price": 160.14,
-      "prev": 160.09,
-      "change30d": -13.4,
+      "price": 160.34,
+      "prev": 160.14,
+      "change30d": -13.3,
       "high52w": 409.99,
       "low52w": 152.99,
-      "volume30d": 829,
-      "soldLast7d": 508,
-      "listings": 65,
+      "volume30d": 832,
+      "soldLast7d": 506,
+      "listings": 67,
       "bid": 151.96,
       "ask": 159.96,
       "spread": 5.1,
@@ -344,7 +344,7 @@
       "momentum": "bearish",
       "signal": "PREORDER",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:24.200727+00:00"
+      "lastUpdated": "2026-12-24T22:16:18.296151+00:00"
     },
     "EB-01": {
       "price": 835.86,
@@ -362,7 +362,7 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:25.350424+00:00"
+      "lastUpdated": "2026-12-24T22:16:19.539177+00:00"
     },
     "EB-02": {
       "price": 645.7,
@@ -380,11 +380,11 @@
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:26.527453+00:00"
+      "lastUpdated": "2026-12-24T22:16:20.749448+00:00"
     },
     "EB-03": {
       "price": 262.83,
-      "prev": 262.54,
+      "prev": 262.83,
       "change30d": -2.9,
       "high52w": 564.98,
       "low52w": 44.49,
@@ -398,7 +398,7 @@
       "momentum": "neutral",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:27.710716+00:00"
+      "lastUpdated": "2026-12-24T22:16:21.943384+00:00"
     },
     "PRB-01": {
       "price": 911.05,
@@ -416,25 +416,25 @@
       "momentum": "neutral",
       "signal": "HOLD",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:28.876087+00:00"
+      "lastUpdated": "2026-12-24T22:16:22.983774+00:00"
     },
     "PRB-02": {
-      "price": 314.52,
+      "price": 313.8,
       "prev": 314.52,
-      "change30d": -6.7,
+      "change30d": -6.9,
       "high52w": 622.49,
       "low52w": 231.98,
-      "volume30d": 97,
+      "volume30d": 98,
       "soldLast7d": 29,
       "listings": 48,
       "bid": 291.55,
       "ask": 306.9,
       "spread": 5.1,
-      "rsi": 19,
+      "rsi": 18,
       "momentum": "bearish",
       "signal": "WATCH",
       "stale": false,
-      "lastUpdated": "2026-12-24T21:16:30.041668+00:00"
+      "lastUpdated": "2026-12-24T22:16:24.186866+00:00"
     }
   }
 }
